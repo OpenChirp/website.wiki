@@ -2,16 +2,16 @@
 
 ## Location
 ### Location tree
--[ ] Browse Tree
--[ ] Add/Update Location
--[ ] List devices at a location
--[ ] Delete Location
+- [ ] Browse Tree
+- [ ] Add/Update Location
+- [ ] List devices at a location
+- [ ] Delete Location
 
 ## Device
 ### Device page
--[ ] Needs 4 tabs : Properties | Transducers | Commands | Services
--[ ] Add new device
--[ ] Delete Device
+- [ ] Needs 4 tabs : Properties | Transducers | Commands | Services
+- [ ] Add new device
+- [ ] Delete Device
 
 ### Properties Page
 
